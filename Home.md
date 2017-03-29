@@ -115,12 +115,3 @@ Issues and pull requests may be assigned certain status tags. These statuses are
 - Only appears in issues. Similar to the Resolved tag, the aformentioned issue is satisfied by a prior pull request or commit, but the point at which the issue was satisfied is unknown, except that it is currently satisfied.
 
 <hr>
-
-## Misc. Tags
-These tags do not fit into other tag categories at this time.
-
-### Do Not Merge
-- Only appears in pull requests. The pull request is not to be merged until this tag is removed.
-
-### Poorly Explained
-- The issue or pull request's description doesn't provide sufficient information about its self.
