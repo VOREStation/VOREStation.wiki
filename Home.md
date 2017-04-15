@@ -55,7 +55,7 @@ All issues are to be given a priority. Some pull requests are given priority, bu
 **Example:** Making it so guns can be held in two hands for better accuracy.
 
 ### Minor
-- (As a feature or bug) The issue is purely cosmetic, or the issue has no impact on gameplay, or the issue describes a bug that requires such extensive and elaborate steps to reproduce that no sane person would stumble on it by accident.<br>
+- (As a feature or bug) The issue is purely cosmetic, or the issue has no impact on gameplay, or the issue describes a bug that requires such extensive and elaborate steps to reproduce that no sane person would stumble on it by accident. This also includes bugs that don't appear without admin abuse.<br>
 **Example:** Alien blood is red instead of green.
 
 <hr>
