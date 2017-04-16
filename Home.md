@@ -43,19 +43,19 @@ All issues are to be given a priority. Some pull requests are given priority, bu
 **Example:** Adding the ability to eat people.
 
 ### Severe
-- (As a bug) A certain job or feature is essentially unusable because of a bug.<br>
+- (As a bug) A certain job or feature becomes unusable when the bug occurs.<br>
 **Example:** Stun batons do not stun people.
 - (As a feature) An existing functionality is being reworked to behave distinctly differently than before.<br>
 **Example:** Replacing cloning with re-sleeving.
 
 ### Moderate
-- (As a bug) A certain job or feature clearly does not behave as intended, but the bug does not prevent the feature from working.<br>
+- (As a bug) A certain job or feature becomes temporarily unusable, or disrupts the feature from working as desired.<br>
 **Example:** Guns unload from the bottom of the magazine instead of the top.
 - (As a feature) An existing functionality is improved or changed to better perform its original purpose.<br>
 **Example:** Making it so guns can be held in two hands for better accuracy.
 
 ### Minor
-- (As a feature or bug) The issue is purely cosmetic, or the issue has no impact on gameplay, or the issue describes a bug that requires such extensive and elaborate steps to reproduce that no sane person would stumble on it by accident. This also includes bugs that don't appear without admin abuse.<br>
+- (As a feature or bug) The issue is purely cosmetic, or the issue has no impact on any feature, or the issue describes a bug that requires such extensive and elaborate steps to reproduce that no sane person would stumble on it by accident. This also includes bugs that don't appear without admin abuse.<br>
 **Example:** Alien blood is red instead of green.
 
 <hr>
