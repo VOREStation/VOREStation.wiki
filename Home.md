@@ -71,7 +71,7 @@ Some issues and pull requests must have certain tasks finished before they can b
 - As a pull request, the code being showcased in the pull request must be tested to ensure it functions as desired before being merged.
 
 ### Requires Discussion
-- Admin and community input is required before the issue or pull request can be finalized.
+- Admin and community input is required on Github before the issue or pull request can be finalized.
 
 <hr>
 
