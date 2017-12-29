@@ -105,11 +105,11 @@ Issues and pull requests may be assigned certain status tags. These statuses are
 ### Successfully Tested
 - Only appears in pull requests. The code shown in the pull request has been tested to ensure quality.
 
-### Won't Add
-- Only appears on features. The changes suggested by the aformentioned feature will not be added due to the feature being undesired.
+### Won't Change
+- Only appears on features. The changes suggested by the aforementioned issue or PR will not be merged due to the feature being undesired.
 
 ### Won't Fix
-- Only appears on bugs. The aformentioned bug will not be fixed due to the bug not being worth fixing, or not possible to fix.
+- Only appears on bugs. The aforementioned bug, while acknowledged as a bug, will not be fixed due to the bug not being worth fixing, or not possible to fix.
 
 ### Works In Latest Build
 - Only appears in issues. Similar to the Resolved tag, the aformentioned issue is satisfied by a prior pull request or commit, but the point at which the issue was satisfied is unknown, except that it is currently satisfied.
