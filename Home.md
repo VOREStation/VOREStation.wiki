@@ -10,7 +10,7 @@ All issues and pull requests must be labeled with a type tag. The types are defi
 ### Bug
 - An existing functionality is not behaving as desired. If the bug is known to affect Polaris code too, ensure you report it there as well, and leave a link to the Polaris Github issue in the issue posted here.
 
-### Feature
+### Feature/Suggestion
 - Either an existing functionality is behaving as desired but is being changed, or a new functionality is being added. If this is a change to the map, use the "Map" tag instead.
 
 ### Fluff
