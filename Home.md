@@ -33,8 +33,8 @@ All issues and pull requests must be labeled with a type tag. The types are defi
 
 <hr>
 
-## Priority
-All issues are to be given a priority. Some pull requests are given priority, but this is not required. Priority is defined as follows from most to least urgent as follows:
+## Severity
+All issues are to be given a severity rating. Some pull requests are given severity, but this is not required. Note that severity does not always correlate to how urgent a change needs to be done. A minor bug fix might be done before a moderate feature suggestion, for example, as bug fixes generally take priority. Severity defined as the impact that the bug or change has on the game. These levels of severity are defined as follows from most to least substantial:
 
 ### BLOCKER
 - (As a bug) The entire game cannot be started or cannot run to the end of a round because of this bug.<br>
@@ -42,7 +42,7 @@ All issues are to be given a priority. Some pull requests are given priority, bu
 - (As a feature) The feature must be added as a requirement for why players come to play on the server.<br>
 **Example:** Adding the ability to eat people.
 
-### Severe
+### High
 - (As a bug) A certain job or feature becomes unusable when the bug occurs.<br>
 **Example:** Stun batons do not stun people.
 - (As a feature) An existing functionality is being reworked to behave distinctly differently than before.<br>
