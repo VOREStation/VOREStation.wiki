@@ -23,7 +23,7 @@ All issues and pull requests must be labeled with a type tag. The types are defi
 - The issue regards a change to the map. If the change is to correct an error, use the "Bug" label instead.
 
 ### Refactor
-- Functionality should not be changed, but the code is being reorganized to be more easily read or allow for future improvements.
+- Functionality in-game is not changed, but the code is being reorganized to be more easily read, optimized, modularized, etc.
 
 ### Misc
 - Desired changes do not affect the code at all, such as changes to the README.md file, or licensing information.
