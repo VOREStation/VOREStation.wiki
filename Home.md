@@ -1,5 +1,11 @@
 Welcome to the VOREStation code wiki! There's a lot that needs to be added here, but for now, this page will just explain what the labels mean on different issues. Eventually this will be moved to another page.
 
+If you are seeking information on how to start your own SS13 server, create a server with the intent of testing, or any other of the various reasons you would need a private server environment then this guide will walk you step by step through the process: 
+
+https://docs.google.com/document/d/e/2PACX-1vSSiSULqQBie54dix9dJsXIa7iNr1wUgK1-EcvkXqIehEywf6QcuKbQ_RxEtfK2oG1469bavgh31jnP/pub
+
+The guide has been tested and is still accurate as of 23-8-2022. In the event of an error, starting from step one and repeating the process will generally fix any issues ran in during testing.
+
 All labels are defined below:
 
 <hr>
